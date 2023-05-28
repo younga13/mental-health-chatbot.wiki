@@ -15,6 +15,9 @@ SentenceBERT 모델을 사용하였음
 * [서울 아산병원](http://ent.amc.seoul.kr/asan/depts/ent/K/disease.do?menuId=4076)
 
 ## 3. 화상 동상 이미지 분류 기능
-인공지능 모델을 이용하여 화상, 동상 이미지를 학습시킴. 
+인공지능 모델을 이용하여 화상, 동상 이미지를 학습 시킴. 
+-> ResNet50으로 하였으나 정확도가 너무 낮아 모델을 변경 시킴
+
 
 [참고 모델]
+* [ResNet50](https://github.com/younga13/080263/tree/master/chap5)
