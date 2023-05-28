@@ -21,3 +21,11 @@ SentenceBERT 모델을 사용하였음
 
 [참고 모델]
 * [ResNet50](https://github.com/younga13/080263/tree/master/chap5)
+
+## 4. 개발자 매뉴얼
+
+* 1. 텍스트 쳇봇 데이터 추가
+* 2. 이미지 챗봇 데이터 추가
+
+## 5. 협력자
+*  @leegangryong1 이메일
