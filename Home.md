@@ -4,6 +4,7 @@
 ## 1. 심리 상담 기능
 SentenceBERT 모델을 사용하였음
 -> 한국어 문장 처리 모델 [SentenceBERT](https://huggingface.co/jhgan/ko-sroberta-multitask)
+![챗봇 심리상담 기능]("C:\Users\21813903\Desktop\심리 기능 챗봇.png")
 
 [사용 데이터]
 * [웰니스 대화 스크립트 데이터셋](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=120&topMenu=100&dataSetSn=267&aihubDataSe=extrldata)
