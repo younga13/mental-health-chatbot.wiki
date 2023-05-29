@@ -11,6 +11,7 @@ SentenceBERT 모델을 사용하였음
 
 ## 2. 이비인후과 질환 예측
 심리 상담 기능과 같은 모델로 구현하였음. 데이터는 직접 만들어서 사용하였음.
+![이비인후과 질환 챗봇](https://github.com/younga13/mental-health-chatbot/assets/129020528/4ed84754-a22a-4d3f-b935-ff3a208fd2ec)
 
 [참고 데이터]
 * [서울 아산병원](http://ent.amc.seoul.kr/asan/depts/ent/K/disease.do?menuId=4076)
