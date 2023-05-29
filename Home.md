@@ -28,4 +28,4 @@ SentenceBERT 모델을 사용하였음
 * 2. [이미지 챗봇 데이터 추가 사용](https://github.com/younga13/mental-health-chatbot/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC%7C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)
 
 ## 5. 협력자
-*  @leegangryong1 이메일
+*  @leegangryong1  gangryong.hci.du@gmail.cpm
