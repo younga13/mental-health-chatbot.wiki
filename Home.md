@@ -20,6 +20,7 @@ SentenceBERT 모델을 사용하였음
 인공지능 모델을 이용하여 화상, 동상 이미지를 학습 시킴. 
 -> ResNet50으로 하였으나 정확도가 너무 낮아 모델을 변경 시킴
 
+![화상 동상 기능 챗봇](https://github.com/younga13/mental-health-chatbot/assets/129020528/6600f897-80cf-44c5-b46f-8252ccbbb084)
 
 [참고 모델]
 * [ResNet50](https://github.com/younga13/080263/tree/master/chap5)
