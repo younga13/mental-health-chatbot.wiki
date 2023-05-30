@@ -44,5 +44,8 @@
 * 1. [텍스트 쳇봇 데이터 추가 사용](https://github.com/younga13/mental-health-chatbot/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC%7C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)
 * 2. [이미지 챗봇 데이터 추가 사용](https://github.com/younga13/mental-health-chatbot/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC%7C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)
 
-## 5. 협력자
+## 5. 사용자 매뉴얼
+* 1. 실행 방법
+
+## 6. 협력자
 *  @leegangryong1  gangryong.hci.du@gmail.cpm
